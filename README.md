@@ -1,49 +1,77 @@
 <h1 align="center">Hi 👋, I'm Adaikalaraj</h1>
-<h3 align="center">Java Full Stack Developer | Spring Boot | Microservices | Angular</h3>
+<h3 align="center">Java Full Stack Developer | Spring Boot | Microservices | Angular | SQL</h3>
 
 ---
 
-## 🚀 About Me
-- 🔭 I’m a **Java Full Stack Developer** with hands-on experience in building scalable enterprise applications  
-- 🧑‍💻 Skilled in **Spring Boot, Microservices, Angular, REST APIs, SQL**  
-- 💼 Currently working at **Assystem India Limited**  
-- 🌱 Continuously learning **Cloud, Docker, and DevOps**  
-- ⚡ I believe in clean code, performance optimization, and solving real-world problems  
+## 🚀 About Me  
+- 💼 Java Full Stack Developer with experience in **Enterprise ERP, HRM Systems, Finance Modules, Tracking Tools, and Active Directory Management Solutions**  
+- 🧑‍💻 Strong knowledge in **Spring Boot, Microservices, Angular, REST APIs, SQL, and Cloud-ready architectures**  
+- 🔧 Experienced in building scalable applications used for **employee management, finance workflows, service account automation, and organization-level tracking**  
+- 🌱 Currently upskilling in **Docker, CI/CD, Cloud (AWS)**  
+- ⚡ Passionate about **clean code, performance optimization, and solving complex business problems**
 
 ---
 
-## 🛠️ Tech Skills
+## 🛠️ Tech Skills  
 
-### **Backend**
+### 🔹 Backend  
 - Java • Spring Boot • Microservices • Spring Security  
 - Hibernate • JPA • Maven  
 
-### **Frontend**
+### 🔹 Frontend  
 - Angular • TypeScript • PrimeNG • HTML • CSS  
 
-### **Database**
+### 🔹 Database  
 - MySQL • PostgreSQL • Oracle  
 
-### **DevOps / Tools**
+### 🔹 DevOps / Tools  
 - Git • GitHub • Docker • Postman  
+- Active Directory Integration • Excel Automation (XLSX)
 
 ---
 
-## 📌 Featured Projects
-> (*Replace with your real projects — I can help you write project README files too*)
+## 📌 Featured Projects & Domains  
 
-### 🔹 Employee Management System  
-**Spring Boot + Angular** application with JWT Authentication, CRUD operations, and role-based access.
-
-### 🔹 Microservices Order System  
-Distributed architecture using **Spring Boot Microservices**, API Gateway, and Config Server.
-
-### 🔹 Excel Automation Tool  
-Excel Import/Export with Schema Mapping using **Angular + XLSX**.
+### 🔹 **HRM & Finance ERP System**  
+A large-scale **Enterprise Resource Planning** solution covering:  
+- Employee management  
+- Leave & attendance  
+- Finance workflows  
+- Multi-level approval processes  
+- Built using **Spring Boot + Angular + SQL**
 
 ---
 
-## 📊 GitHub Stats
+### 🔹 **Tracking Tool System**  
+A platform for tracking and monitoring:  
+- Organization workflows  
+- Ticketing processes  
+- Validation status  
+- Custom KPIs & dashboards  
+Developed with **Angular**, **Spring Boot**, **REST APIs**, and **Microservices**.
+
+---
+
+### 🔹 **Active Directory Management Tool**  
+A centralized internal tool for:  
+- Automation of AD account creation  
+- Role/privilege updates  
+- OU-based validation  
+- Status tracking and reporting  
+Tech: **Java Spring Boot, AD Integration, Angular, SQL**
+
+---
+
+### 🔹 **Excel Automation & Data Processing**  
+Features included:  
+- Import Excel → schema mapping  
+- Data validation & UI filtering  
+- Custom export formats, conditional styling, multi-header exports  
+Tech: **Angular + XLSX + Spring Boot APIs**
+
+---
+
+## 📊 GitHub Stats  
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=adaikalaraj123&show_icons=true" />
 </p>
@@ -54,7 +82,7 @@ Excel Import/Export with Schema Mapping using **Angular + XLSX**.
 
 ---
 
-## 🔗 Connect With Me
+## 🔗 Connect With Me  
 <p>
   <a href="https://www.linkedin.com/in/adaikalaraj-a-49a695154/">
     <img src="https://img.shields.io/badge/LinkedIn-Adaikalaraj-blue?style=for-the-badge&logo=linkedin" />
@@ -63,9 +91,9 @@ Excel Import/Export with Schema Mapping using **Angular + XLSX**.
 
 ---
 
-### 📺 Also on YouTube  
-🎥 *Adaikalam Media* — Tamil storytelling & entertainment
+### 📺 My YouTube Channel  
+🎥 *Adaikalam Media* — Tamil storytelling & creative content  
 
 ---
 
-⭐️ **Thanks for visiting my profile!**
+⭐ **Thanks for visiting my profile! Explore my repositories to see my work.**
